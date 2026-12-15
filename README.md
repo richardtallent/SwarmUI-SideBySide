@@ -4,6 +4,10 @@ This [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) extension can save e
 
 It is handy for img2img, inpainting, and image-edit workflows, where you want to see the before and after in a single file.
 
+![Example output: the original photo of a cat on an open book on the left, and the edited result with the cat wearing a knitted hat on the right](example.webp)
+
+*A single saved file. The original was supplied as a Prompt Image to an image-edit model with the prompt "The cat is wearing a silly hat".*
+
 ## Install
 
 Clone into `src/Extensions/` of your SwarmUI, then restart (or run the update script, or use a `launch-dev` script).
